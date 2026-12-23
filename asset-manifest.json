@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/workout/static/css/main.b6bf5ae1.css",
-    "main.js": "/workout/static/js/main.b5b417d8.js",
+    "main.css": "/workout/static/css/main.f8dc260d.css",
+    "main.js": "/workout/static/js/main.818b5a39.js",
     "index.html": "/workout/index.html",
-    "main.b6bf5ae1.css.map": "/workout/static/css/main.b6bf5ae1.css.map",
-    "main.b5b417d8.js.map": "/workout/static/js/main.b5b417d8.js.map"
+    "main.f8dc260d.css.map": "/workout/static/css/main.f8dc260d.css.map",
+    "main.818b5a39.js.map": "/workout/static/js/main.818b5a39.js.map"
   },
   "entrypoints": [
-    "static/css/main.b6bf5ae1.css",
-    "static/js/main.b5b417d8.js"
+    "static/css/main.f8dc260d.css",
+    "static/js/main.818b5a39.js"
   ]
 }
